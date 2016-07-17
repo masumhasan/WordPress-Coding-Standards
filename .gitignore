@@ -6,3 +6,5 @@ composer.lock
 phpunit.xml
 phpcs.xml
 .phpcs.xml
+config.bat
+node_modules
