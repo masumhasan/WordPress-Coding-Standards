@@ -4,3 +4,5 @@
 vendor
 composer.lock
 phpunit.xml
+config.bat
+node_modules
